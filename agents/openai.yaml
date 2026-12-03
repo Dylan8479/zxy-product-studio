@@ -1,0 +1,4 @@
+interface:
+  display_name: "ZXY跨境商品视觉"
+  short_description: "根据商品图片直接制作主图、详情图及真实场景图，支持产品配色与俄语文案"
+  default_prompt: "使用 $zxy-product-studio，根据我上传的商品图和介绍直接生成商品图片，并检查产品结构、场景和文字。"
