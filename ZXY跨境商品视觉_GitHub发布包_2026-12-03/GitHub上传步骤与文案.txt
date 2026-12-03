@@ -1,0 +1,21 @@
+仓库名称：zxy-product-studio
+仓库描述（Description）：上传产品图，生成电商主图、详情图和真实场景图，支持多语言文案。适用于具备生图能力的 Agent。
+Topics：agent-skills, ecommerce, product-photography, image-generation, codex, cross-border-ecommerce
+版本标签：v1.0.0
+Release 标题：ZXY 跨境商品视觉 v1.0.0
+Release 说明：首个发布版本。包括商品识别与事实确认流程、产品配色及真实场景规则、多语言图片、交付检查，以及浮潜套装原图与俄语场景成图演示。需要 Agent 已有的生图工具；两个 Python 脚本仅准备任务与校验文件，不执行生图。
+
+手动上传步骤：
+1. 在 GitHub 新建仓库，名称填 zxy-product-studio，描述复制上文，若要公开分享则选择 Public。
+2. 进入仓库，选择 uploading an existing file（或 Add file → Upload files）。
+3. 打开“上传这些文件到GitHub”文件夹，选择里面所有文件和子文件夹，拖进上传区域。不要把整个外层文件夹套进去，也不要只上传 ZIP；仓库根目录必须能看到 README.md 和 SKILL.md。
+4. 提交说明填：发布 ZXY 跨境商品视觉 v1.0.0。点击 Commit changes。
+5. 回仓库首页，确认 README 能显示对比图和演示 GIF；右侧 About 填写上面的描述和 Topics。
+6. 可选建立 Release：标签 v1.0.0，上传 zxy-product-studio-1.0.0.skill.zip 作为附件，便于粉丝下载技能安装包。
+
+文件位置：
+上传内容：本目录下“上传这些文件到GitHub”内的全部内容。
+技能安装附件：zxy-product-studio-1.0.0.skill.zip。
+GitHub项目备份包.zip：本地备份用途，不要只把该 ZIP 当成源码上传。
+
+没有替你选择开源许可证。如希望允许别人自由修改和再分发，需要根据实际权利确定许可证后再添加。当前没有创建远程仓库、登录或提交到 GitHub。

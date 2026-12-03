@@ -1,0 +1,27 @@
+{
+  "readme_local_links": "通过",
+  "scripts_syntax": "通过",
+  "json": "通过",
+  "images": [
+    {
+      "file": "comparison.jpg",
+      "bytes": 252986
+    },
+    {
+      "file": "demo.gif",
+      "bytes": 394117
+    },
+    {
+      "file": "snorkel-input.jpg",
+      "bytes": 161977
+    },
+    {
+      "file": "snorkel-result.jpg",
+      "bytes": 426271
+    }
+  ],
+  "zip_readback": "通过",
+  "local_user_paths": "未发现",
+  "github_uploaded": false,
+  "demo": "一张真实生成案例，GIF是原图与成图轮播"
+}
